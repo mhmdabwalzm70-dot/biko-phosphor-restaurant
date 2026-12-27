@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="احجز طاولتك الآن في مطعم بيكو فسفور للاستمتاع بأشهى المأكولات البحرية">
+  <title>بيكو فسفور | حجز طاولة</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">بيكو فسفور</div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="menu.html">المنيو</a></li>
+        <li><a href="about.html">عن المطعم</a></li>
+        <li><a href="reservation.html" class="active">حجز طاولة</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">حجز طاولة</h1>
+
+    <form id="reservation-form" class="form-card" novalidate>
+      <div class="form-group">
+        <label for="name">الاسم الكامل</label>
+        <input type="text" id="name" placeholder="اكتب اسمك هنا">
+        <small class="error-msg" id="name-error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">البريد الإلكتروني</label>
+        <input type="email" id="email" placeholder="example@email.com">
+        <small class="error-msg" id="email-error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="guests">عدد الأفراد</label>
+        <input type="number" id="guests" min="1" max="20" placeholder="مثلاً: 4">
+        <small class="error-msg" id="guests-error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="date">تاريخ الحجز</label>
+        <input type="date" id="date">
+        <small class="error-msg" id="date-error"></small>
+      </div>
+
+      <button type="submit" class="btn">تأكيد الحجز</button>
+      <p class="success-msg" id="success-msg"></p>
+    </form>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 مطعم بيكو فسفور</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

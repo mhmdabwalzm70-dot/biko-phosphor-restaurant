@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="قائمة طعام مطعم بيكو فسفور: أسماك مشوية، مقلية، وطواجن بحرية طازجة">
+  <title>بيكو فسفور | المنيو</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">بيكو فسفور</div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="menu.html" class="active">المنيو</a></li>
+        <li><a href="about.html">عن المطعم</a></li>
+        <li><a href="reservation.html">حجز طاولة</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">قائمة الطعام</h1>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">الكل</button>
+      <button class="filter-btn" data-category="grilled">مشويات</button>
+      <button class="filter-btn" data-category="fried">مقليات</button>
+      <button class="filter-btn" data-category="tagine">طواجن</button>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-card" data-category="grilled">
+        <h3>بوري مشوي ردة</h3>
+        <p>سمك بوري طازج مشوي على الفحم مع تتبيلة الليمون والكمون.</p>
+        <span class="price">180 جنيه</span>
+      </div>
+
+      <div class="menu-card" data-category="grilled">
+        <h3>دنيس سنجاري</h3>
+        <p>سمك دنيس مفتوح ومشوي بالخضار والخلطة السرية.</p>
+        <span class="price">260 جنيه</span>
+      </div>
+
+      <div class="menu-card" data-category="fried">
+        <h3>فيليه مقلي كريسبي</h3>
+        <p>قطع فيليه قشر بياض مقرمشة تُقدم مع صوص التارتار.</p>
+        <span class="price">220 جنيه</span>
+      </div>
+
+      <div class="menu-card" data-category="fried">
+        <h3>كاليماري مقلي</h3>
+        <p>حلقات كاليماري طازجة مقلية بتتبيلة مقرمشة.</p>
+        <span class="price">200 جنيه</span>
+      </div>
+
+      <div class="menu-card" data-category="tagine">
+        <h3>طاجن جمبري بالكريمة</h3>
+        <p>جمبري جامبو في صوص الكريمة والموتزاريلا بالفرن.</p>
+        <span class="price">320 جنيه</span>
+      </div>
+
+      <div class="menu-card" data-category="tagine">
+        <h3>طاجن سبيط بالصلصة</h3>
+        <p>قطع سبيط مطهوة في صلصة الطماطم المتبلة والفلفل الألوان.</p>
+        <span class="price">250 جنيه</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>جميع الحقوق محفوظة &copy; 2026 مطعم بيكو فسفور</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
